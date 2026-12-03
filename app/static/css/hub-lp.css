@@ -441,10 +441,21 @@
 }
 .lp-guide-thumb {
     width: 100%;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     display: block;
 }
+.lp-guide-thumb-ph {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    background: linear-gradient(135deg, var(--lp-accent), var(--lp-ink));
+}
+.lp-guide-thumb-ph[data-activity="ski"]  { background: linear-gradient(135deg, #1b4f72, #2e6da4); }
+.lp-guide-thumb-ph[data-activity="surf"] { background: linear-gradient(135deg, #0e7490, #22b8c9); }
+.lp-guide-thumb-ph[data-activity="dive"] { background: linear-gradient(135deg, #0f766e, #14b8a6); }
+.lp-guide-thumb-ph[data-activity="camp"] { background: linear-gradient(135deg, #3f6212, #74a62e); }
 .lp-guide-body {
     display: flex;
     flex-direction: column;

@@ -71,7 +71,11 @@
         <div class="onsen-grid">
             {% for guide in guide_rows %}
             <a href="/guide/{{ guide.id }}" class="onsen-card">
-                <img src="{{ guide.thumbnail }}" alt="{{ guide.title }}" class="card-thumb">
+                {% if guide.thumbnail and 'default.jpg' not in guide.thumbnail %}
+                <img src="{{ guide.thumbnail }}" alt="{{ guide.title }}" class="card-thumb guide-card-thumb">
+                {% else %}
+                <span class="card-thumb guide-card-thumb guide-thumb-ph" data-activity="{{ guide.activity or 'leisure' }}" aria-hidden="true">{{ guide.emoji or '🗺️' }}</span>
+                {% endif %}
                 <div class="card-content">
                     <h3 class="card-title">{{ guide.title }}</h3>
                     <p class="card-summary">{{ guide.summary }}</p>
