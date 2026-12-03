@@ -560,6 +560,21 @@ header {
     outline: 3px dashed #ef4444;
     outline-offset: -3px;
 }
+/* Guide cards (home + /guide list) use a 16:9 thumb, unified across both pages. */
+.guide-card-thumb {
+    aspect-ratio: 16 / 9;
+}
+.guide-thumb-ph {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    background: linear-gradient(135deg, var(--accent-color), var(--accent-hover));
+}
+.guide-thumb-ph[data-activity="ski"]  { background: linear-gradient(135deg, #1b4f72, #2e6da4); }
+.guide-thumb-ph[data-activity="surf"] { background: linear-gradient(135deg, #0e7490, #22b8c9); }
+.guide-thumb-ph[data-activity="dive"] { background: linear-gradient(135deg, #0f766e, #14b8a6); }
+.guide-thumb-ph[data-activity="camp"] { background: linear-gradient(135deg, #3f6212, #74a62e); }
 .card-visual { position: relative; }
 .card-play {
     position: absolute; right: 10px; bottom: 10px; z-index: 2;
