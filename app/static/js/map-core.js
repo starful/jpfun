@@ -1,8 +1,10 @@
 import { getThemeColor, findMainTheme } from './utils.js';
+import { ACTIVITY_COLORS, ACTIVITY_ICONS } from './config.js';
 
 let map;
 let clinicMarkers = [];
 let nearbyMarkers = [];
+let homeMarkers = [];
 let infoWindow;
 
 function escapeHtml(text) {
@@ -127,6 +129,68 @@ export async function renderNearbyMarkers(pois) {
 }
 
 /**
+ * Home map: one pin per spot, colored + iconed by activity (ski/surf/dive/camp).
+ */
+export async function renderHomeMarkers(items) {
+    const { AdvancedMarkerElement } = await google.maps.importLibrary("marker");
+    _clearMarkers(homeMarkers);
+
+    items.forEach(item => {
+        if (!item.lat || !item.lng) return;
+        const activity = String(item.activity || '').toLowerCase();
+        const color = ACTIVITY_COLORS[activity] || '#5A6B72';
+        const icon = ACTIVITY_ICONS[activity] || '📍';
+
+        const el = document.createElement('div');
+        el.className = `marker-dot marker-dot--activity marker-dot--${activity || 'default'}`;
+        el.style.backgroundColor = color;
+        el.innerHTML = `<span class="marker-dot-icon" aria-hidden="true">${icon}</span>`;
+        el.setAttribute('role', 'img');
+        el.setAttribute('aria-label', `${activity}: ${item.title || ''}`);
+
+        const marker = new AdvancedMarkerElement({
+            map,
+            position: { lat: parseFloat(item.lat), lng: parseFloat(item.lng) },
+            title: item.title,
+            content: el,
+            zIndex: 10,
+        });
+        marker.itemData = { ...item, activity, is_home: true };
+        marker.addListener('click', () => _showInfoWindow(marker, marker.itemData));
+        homeMarkers.push(marker);
+    });
+}
+
+/**
+ * Highlight one activity's pins on the home map by dimming the rest —
+ * markers stay in place so the filter reads as "emphasize", not "remove".
+ */
+export function filterHomeMarkersByActivity(activityKey) {
+    if (!map) return;
+    const key = String(activityKey || 'all').toLowerCase();
+    const bounds = new google.maps.LatLngBounds();
+    const matched = [];
+
+    homeMarkers.forEach(m => {
+        const match = key === 'all' || m.itemData?.activity === key;
+        m.content?.classList.toggle('marker-dot--dim', !match);
+        m.content?.classList.toggle('marker-dot--emphasis', match && key !== 'all');
+        if (match) {
+            bounds.extend(m.position);
+            matched.push(m);
+        }
+    });
+
+    if (matched.length === 0) return;
+    if (matched.length === 1) {
+        map.setCenter(matched[0].position);
+        map.setZoom(10);
+        return;
+    }
+    map.fitBounds(bounds, { padding: 48 });
+}
+
+/**
  * Region filter: clinic markers are already rendered for the filtered set.
  * Keep nearby pins that relate to any visible clinic id.
  * Fit the map to clinics only — nearby Stay/Food pins would pull the
@@ -202,6 +266,8 @@ export function focusClinicById(id) {
 function _showInfoWindow(marker, item) {
     if (item.is_nearby) {
         infoWindow.setContent(_nearbyInfoHtml(item));
+    } else if (item.is_home) {
+        infoWindow.setContent(_homeInfoHtml(item));
     } else {
         infoWindow.setContent(_clinicInfoHtml(item));
     }
@@ -230,6 +296,18 @@ function _clinicInfoHtml(item) {
     return `
         <div class="info-box-content">
             <div class="info-box-badge">Clinic</div>
+            <div class="info-box-title">${escapeHtml(item.title)}</div>
+            <div class="info-box-address">📍 ${escapeHtml(item.address || '')}</div>
+            <a href="${escapeHtml(item.link || '#')}" class="info-box-link">View Details →</a>
+        </div>`;
+}
+
+function _homeInfoHtml(item) {
+    const activity = String(item.activity || '').toLowerCase();
+    const icon = ACTIVITY_ICONS[activity] || '📍';
+    return `
+        <div class="info-box-content">
+            <div class="info-box-badge info-box-badge--${escapeHtml(activity)}">${icon} ${escapeHtml(activity)}</div>
             <div class="info-box-title">${escapeHtml(item.title)}</div>
             <div class="info-box-address">📍 ${escapeHtml(item.address || '')}</div>
             <a href="${escapeHtml(item.link || '#')}" class="info-box-link">View Details →</a>
