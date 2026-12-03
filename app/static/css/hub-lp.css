@@ -376,6 +376,11 @@
 
 .lp-guides .onsen-grid { margin-top: 8px; }
 
+/* Home map */
+.lp-map-filter {
+    margin-bottom: 16px;
+}
+
 @keyframes lp-rise {
     from { opacity: 0; transform: translateY(18px); }
     to { opacity: 1; transform: translateY(0); }

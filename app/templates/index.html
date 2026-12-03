@@ -146,6 +146,44 @@
             </div>
         </section>
 
+        {# 2.5) Map — all activities, color-coded pins #}
+        <section id="map-section" class="lp-section lp-map" aria-label="Map">
+            <div class="lp-section-head">
+                <h2>
+                    {% if lang == 'ko' %}지도에서 보기{% else %}See it on the map{% endif %}
+                </h2>
+                <p>
+                    {% if lang == 'ko' %}
+                    스키·서핑·다이빙·캠핑 스팟을 색으로 구분해 한 지도에 모았습니다. 카테고리를 눌러 강조해 보세요.
+                    {% else %}
+                    Ski, surf, dive &amp; camp spots on one map, color-coded by category. Tap a category to highlight it.
+                    {% endif %}
+                </p>
+            </div>
+            <div class="lp-map-filter theme-filter-buttons" role="group"
+                 aria-label="{% if lang == 'ko' %}카테고리 필터{% else %}Category filter{% endif %}">
+                <button type="button" class="theme-button active" data-activity="all">
+                    {% if lang == 'ko' %}전체{% else %}All{% endif %}
+                </button>
+                <button type="button" class="theme-button" data-activity="ski">⛷️ {% if lang == 'ko' %}스키{% else %}Ski{% endif %}</button>
+                <button type="button" class="theme-button" data-activity="surf">🏄 {% if lang == 'ko' %}서핑{% else %}Surf{% endif %}</button>
+                <button type="button" class="theme-button" data-activity="dive">🤿 {% if lang == 'ko' %}다이빙{% else %}Dive{% endif %}</button>
+                <button type="button" class="theme-button" data-activity="camp">🏕️ {% if lang == 'ko' %}캠핑{% else %}Camp{% endif %}</button>
+            </div>
+            <div class="map-section">
+                <div id="map" data-map-id="{{ site.maps_id }}"></div>
+                <aside class="map-legend" aria-label="Map legend">
+                    <div class="map-legend-title">{% if lang == 'ko' %}카테고리{% else %}Categories{% endif %}</div>
+                    <ul class="map-legend-list">
+                        <li><span class="map-legend-swatch map-legend-swatch--ski" aria-hidden="true">⛷️</span>{% if lang == 'ko' %}스키{% else %}Ski{% endif %}</li>
+                        <li><span class="map-legend-swatch map-legend-swatch--surf" aria-hidden="true">🏄</span>{% if lang == 'ko' %}서핑{% else %}Surf{% endif %}</li>
+                        <li><span class="map-legend-swatch map-legend-swatch--dive" aria-hidden="true">🤿</span>{% if lang == 'ko' %}다이빙{% else %}Dive{% endif %}</li>
+                        <li><span class="map-legend-swatch map-legend-swatch--camp" aria-hidden="true">🏕️</span>{% if lang == 'ko' %}캠핑{% else %}Camp{% endif %}</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
         {# 3) Guides — hub / JPFun shared guides #}
         {% if hub_guides %}
         <section id="guides" class="lp-section lp-guides" aria-label="JPFun guides">
@@ -264,5 +302,9 @@
         </div>
     </footer>
     <script src="/static/js/hub-hero.js" defer></script>
+    <script>
+    (g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));a.nonce=m.querySelector("script[nonce]")?.nonce||"";m.head.append(a)}));d[l]?console.warn(p+" only loads once. Ignoring:",g):d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})({"key": "{{ site.maps_api_key }}", "v": "beta", "language": "{{ lang }}", "region": "JP"});
+    </script>
+    <script type="module" src="/static/js/home-map.js"></script>
 </body>
 </html>

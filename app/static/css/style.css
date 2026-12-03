@@ -466,6 +466,36 @@ header {
     opacity: 1;
 }
 .marker-dot--pick .marker-dot-icon { line-height: 1; }
+
+/* Home map — category-colored pins (ski/surf/dive/camp) */
+.marker-dot--activity {
+    display: flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.marker-dot--activity .marker-dot-icon { line-height: 1; }
+.marker-dot--activity.marker-dot--dim {
+    opacity: 0.25;
+    filter: grayscale(0.4);
+}
+.marker-dot--activity.marker-dot--emphasis {
+    transform: scale(1.25);
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.7), 0 4px 10px rgba(0,0,0,0.35);
+    z-index: 5;
+}
+
+.map-legend-swatch--ski  { background: #1b4f72; }
+.map-legend-swatch--surf { background: #0e7490; }
+.map-legend-swatch--dive { background: #0f766e; }
+.map-legend-swatch--camp { background: #3f6212; }
+
+.info-box-badge--ski  { background: #e7edf3; color: #1b4f72; }
+.info-box-badge--surf { background: #e1f1f4; color: #0e7490; }
+.info-box-badge--dive { background: #e1f3f1; color: #0f766e; }
+.info-box-badge--camp { background: #edf2e2; color: #3f6212; }
+
 .marker-dot-brand {
     position: absolute;
     right: -6px;
