@@ -88,9 +88,11 @@ Each extra minute of travel is a tradeoff against slope time and crowds. Weekend
 
 ## Quick Resort Comparison: Choose Your Mountain
 
-**GALA Yuzawa** | 90 min via shinkansen | Fastest option—boots on within station
-**Nozawa Onsen** | 2 hours total | Terrain variety, backcountry character
-**Shiga Kogen** | 2.5 hours total | Most runs, highest elevation
-**Biwako Valley** | 90 min from Osaka | Best for Kansai travelers
+| Resort | Travel Time | Highlight |
+|---|---|---|
+| GALA Yuzawa | 90 min via shinkansen | Fastest option—boots on within station |
+| Nozawa Onsen | 2 hours total | Terrain variety, backcountry character |
+| Shiga Kogen | 2.5 hours total | Most runs, highest elevation |
+| Biwako Valley | 90 min from Osaka | Best for Kansai travelers |
 
 All open mid-December through early April. GALA wins for efficiency and first-timers; Nozawa for explorers; Shiga Kogen for all-day variety; Biwako for Osaka-based trips.
