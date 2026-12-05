@@ -1,16 +1,17 @@
 ---
 lang: en
 activity: leisure
-title: 'Japan Seasonal Leisure Guide: Plan Your Ski, Scuba, Surf & Camp Trip'
+title: 'Japan Trip Planner by Season: When to Ski, Scuba, Surf & Camp'
 date: '2026-08-12'
 summary: Pick one main leisure activity per season—ski in December–March, scuba in
   June–September—then add flexible days for food, onsen, or golf.
-description: Complete seasonal guide to planning ski, scuba, surf & camp trips in
-  Japan. Pick your season, choose your activity, add easy side days.
-seo_title: 'Japan Seasonal Leisure Guide: Plan Your Ski, Scuba, Surf & Camp Trip'
-seo_description: Complete seasonal guide to planning ski, scuba, surf & camp trips
-  in Japan. Pick your season, choose your activity, add easy side days.
+description: 'Japan trip planner by season: Best times to ski, scuba dive, surf &
+  camp. Build your itinerary with activity tips & flexible buffer days.'
+seo_title: 'Japan Trip Planner by Season: When to Ski, Scuba, Surf & Camp'
+seo_description: 'Japan trip planner by season: Best times to ski, scuba dive, surf
+  & camp. Build your itinerary with activity tips & flexible buffer days.'
 ---
+
 
 Want to escape to Japan but overwhelmed by planning? Here's the real formula: pick **one main activity** (ski, scuba, surf, or camp), choose your season, then add 1–2 flexible days for ramen, onsen, or golf. That's a complete Japan leisure trip—no binder full of tabs required.
 
@@ -64,3 +65,7 @@ Each leisure activity has its own JPFun guide with regional maps and pacing:
 - **Camp Guide**: Campground availability, elevation, season-specific weather, facilities
 
 Start with your chosen activity above, then add one flexible day for the food and onsen add-ons. Each region map lets you narrow by location, travel time, and your preferences before you book lodging.
+
+## Quick Start: Choose Your Season & Activity
+
+Don't overthink it—match your activity to its best season. December to March for skiing, June to September for scuba and surfing, shoulder months for camping. Most travelers find that combining one main activity with 1–2 flexible buffer days (onsen, ramen, golf) creates memorable trips without the planning stress.

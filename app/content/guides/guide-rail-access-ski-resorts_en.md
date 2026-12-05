@@ -1,16 +1,17 @@
 ---
 lang: en
 activity: ski
-title: 'Ski Japan by Train: Best Resorts from Tokyo & Osaka Without Rental Car'
+title: 'Ski Japan by Train: 2-Hour Shinkansen Access from Tokyo & Osaka'
 summary: Skip the rental car—shinkansen and local trains reach Japan's best ski resorts
   in 2–3 hours from Tokyo or Osaka.
 date: '2026-10-11'
-description: Train-accessible ski resorts near Tokyo and Osaka. GALA, Nozawa, Shiga
-  Kogen, Biwako Valley—shinkansen access, zero rental car stress.
-seo_title: 'Ski Japan by Train: Best Resorts from Tokyo & Osaka Without Rental Car'
-seo_description: Train-accessible ski resorts near Tokyo and Osaka. GALA, Nozawa,
-  Shiga Kogen, Biwako Valley—shinkansen access, zero rental car stress.
+description: Reach GALA, Nozawa, Shiga Kogen, Biwako Valley by shinkansen in 2–3 hours—no
+  rental car needed. Beginner-friendly, all budgets.
+seo_title: 'Ski Japan by Train: 2-Hour Shinkansen Access from Tokyo & Osaka'
+seo_description: Reach GALA, Nozawa, Shiga Kogen, Biwako Valley by shinkansen in 2–3
+  hours—no rental car needed. Beginner-friendly, all budgets.
 ---
+
 
 ## Why Train-Access Resorts Are the Smarter Way to Ski Japan
 
@@ -84,3 +85,12 @@ Decide your season first (Dec–Feb for powder crowds, Mar–Apr for spring corn
 **From Osaka**: Biwako Valley is the closest option; Shiga Kogen and Nozawa are reachable but require longer connections. Plan your base by distance and what fits your ski-time budget.
 
 Each extra minute of travel is a tradeoff against slope time and crowds. Weekend trips favor the two-hour resorts; longer trips give Nozawa or Shiga Kogen time to pay off.
+
+## Quick Resort Comparison: Choose Your Mountain
+
+**GALA Yuzawa** | 90 min via shinkansen | Fastest option—boots on within station
+**Nozawa Onsen** | 2 hours total | Terrain variety, backcountry character
+**Shiga Kogen** | 2.5 hours total | Most runs, highest elevation
+**Biwako Valley** | 90 min from Osaka | Best for Kansai travelers
+
+All open mid-December through early April. GALA wins for efficiency and first-timers; Nozawa for explorers; Shiga Kogen for all-day variety; Biwako for Osaka-based trips.
