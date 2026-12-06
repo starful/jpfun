@@ -15,10 +15,10 @@ Japan's ski industry grew up differently than North American or European resorts
 
 Here's a realistic snapshot of ski gear rental cost by region, based on standard 1-day adult packages (skis or board, boots, poles if applicable) in recent seasons. Prices fluctuate with the yen and fuel surcharges, so treat these as planning ranges rather than quotes.
 
-- **Niseko rental (Hirafu/Annupuri/Niseko Village):** ¥5,000–¥8,000/day for standard packages; premium or demo gear (Burton, Salomon, Rossignol top-tier) runs ¥8,000–¥12,000/day. Multi-day rentals drop the per-day rate by 15–30%.
+- **Niseko rental (Hirafu/Annupuri/Niseko Village):** ¥4,000–¥6,500/day for standard ski/snowboard full-set packages; premium or demo gear (Burton, Salomon, Rossignol top-tier) runs above ¥10,000/day. Multi-day rentals drop the per-day rate by 15–30%.
 - **Rusutsu rental:** Slightly cheaper than Niseko, typically ¥4,500–¥7,000/day for standard packages, since Rusutsu's rental shops see less international premium-brand demand and more all-inclusive resort-package guests.
 - **Nagano resorts (Hakuba, Nozawa Onsen, Shiga Kogen):** ¥4,000–¥6,500/day, generally the most affordable of the major Japanese ski resorts due to higher domestic skier volume and more competition among shops.
-- **Furano and smaller Hokkaido resorts:** ¥3,500–� ¥6,000/day — often the best value-for-snow-quality ratio in the country.
+- **Furano and smaller Hokkaido resorts:** ¥3,500–¥6,000/day — often the best value-for-snow-quality ratio in the country.
 
 For context, travelers often compare these numbers against Whistler Blackcomb rental pricing in Canada, where a standard day package commonly runs CAD $65–$90 (roughly ¥7,000–¥9,500 at current exchange rates), with premium demo gear well above that. Japan is frequently 20–40% cheaper than Whistler Blackcomb for equivalent gear quality, which is a major reason budget-conscious boarders increasingly route their season toward Hokkaido or Nagano instead of North America.
 
