@@ -1005,6 +1005,7 @@ header {
     .detail-plan-card { padding: 18px 16px 14px; }
     .detail-transit-row { grid-template-columns: 1fr; gap: 4px; }
     .detail-nearby-grid { grid-template-columns: 1fr; }
+    .detail-img-wrap { aspect-ratio: 4 / 3; }
 }
 
 /* --- Reactions (like / dislike) --- */
