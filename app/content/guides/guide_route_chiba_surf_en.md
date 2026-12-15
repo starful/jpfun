@@ -2,14 +2,12 @@
 lang: en
 activity: route
 emoji: 🏄
-title: 'Chiba Surf Guide: 2-Night Itinerary from Tokyo (Japan) - JPFun'
+title: 'Chiba Surf Guide: 2-Night Itinerary from Tokyo (Japan)'
 date: '2026-08-12'
-summary: Repositioned title to lead with 'Surf Guide' (more discoverable) and Tokyo
-  location for broader geo intent; reordered meta to lead with the offer (2-night
-  trip) rather than the comparison.
+summary: 'A 2-night Chiba surf trip from Tokyo — quieter peaks than Shonan, a day-by-day plan, and backups for flat days.'
 description: Plan a 2-night Chiba surf trip from Tokyo with quieter peaks and day-by-day
   tips. Find better waves and escape the Shonan crowds.
-seo_title: 'Chiba Surf Guide: 2-Night Itinerary from Tokyo (Japan) - JPFun'
+seo_title: 'Chiba Surf Guide: 2-Night Itinerary from Tokyo (Japan)'
 seo_description: Plan a 2-night Chiba surf trip from Tokyo with quieter peaks and
   day-by-day tips. Find better waves and escape the Shonan crowds.
 ---

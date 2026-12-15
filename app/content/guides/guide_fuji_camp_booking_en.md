@@ -1,9 +1,8 @@
 ---
 lang: en
 activity: camp
-title: 'Fuji Five Lakes Camping Reservations: Book 60–90 Days Ahead | Nissan Strategy'
-summary: Strengthened title with 'How to Book' for discovery. Refined meta description
-  under 155 chars. Added cancellation backup section to address low impressions.
+title: 'Fuji Five Lakes Camping Reservations: Book 60–90 Days Ahead'
+summary: 'Fuji Five Lakes camping opens 60–90 days ahead and peak dates go fast. Booking windows, lake-by-lake strategy and cancellation backups.'
 date: '2026-08-19'
 description: 'Fuji Five Lakes camping: 60–90 day booking windows, midnight JST opens.
   Peak spots fill fast. Kawaguchiko, Yamanakako, Motosuko strategies & cancellation
