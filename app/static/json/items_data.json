@@ -1,6 +1,6 @@
 {
   "last_updated": "2026.12.15",
-  "total_count": 602,
+  "total_count": 616,
   "items": [
     {
       "id": "ichinomiya_beach_en",
@@ -7878,6 +7878,27 @@
       "link": "/item/camp_pending_08_en"
     },
     {
+      "id": "ski_pending_07_ko",
+      "lang": "ko",
+      "title": "아사히다케 로프웨이 스키 완전정복: 홋카이도 다이세츠산 파우더의 진수",
+      "lat": 43.664,
+      "lng": 142.854,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/ski_pending_07.jpg",
+      "youtube_id": "",
+      "address": "Asahidake Ropeway Ski, Japan",
+      "published": "2026-09-20",
+      "summary": "리프트 없이 로프웨이 하나로 오르는 원시의 화산 사면, 니세코보다 조용하고 거칠게 눈을 즐기고 싶은 스키어를 위한 홋카이도 최고봉 활강지입니다.",
+      "website": "",
+      "tel": "",
+      "region": "hokkaido",
+      "source_image": "",
+      "link": "/item/ski_pending_07_ko"
+    },
+    {
       "id": "surf_pending_09_ko",
       "lang": "ko",
       "title": "아마미 나제 서프 완벽 가이드 – 아마미 오시마 숨은 포인트 브레이크 탐방",
@@ -8151,25 +8172,25 @@
       "link": "/item/camp_pending_07_ko"
     },
     {
-      "id": "asahidake_ko",
-      "lang": "ko",
-      "title": "아사히다케 로프웨이 스키 완전정복: 홋카이도 다이세츠산 파우더의 진수",
-      "lat": 43.659,
-      "lng": 142.81,
+      "id": "ski_pending_08_en",
+      "lang": "en",
+      "title": "Sahoro Resort Guide: Hokkaido's Powder Playground for Every Skier",
+      "lat": 43.168,
+      "lng": 142.778,
       "activity": "ski",
       "categories": [
         "Ski"
       ],
-      "thumbnail": "/static/images/asahidake.jpg",
+      "thumbnail": "/static/images/ski_pending_08.jpg",
       "youtube_id": "",
-      "address": "일본 홋카이도 히가시카와정 아사히다케",
+      "address": "Sahoro Resort, Japan",
       "published": "2026-09-20",
-      "summary": "리프트 없이 로프웨이 하나로 오르는 원시의 화산 사면, 니세코보다 조용하고 거칠게 눈을 즐기고 싶은 스키어를 위한 홋카이도 최고봉 활강지입니다.",
-      "website": "https://asahidake.hokkaido.jp/",
+      "summary": "Sahoro Resort delivers uncrowded Hokkaido powder, wide groomers, and a rare on-mountain safari all in one trip. Here's how to plan the perfect visit.",
+      "website": "",
       "tel": "",
       "region": "hokkaido",
       "source_image": "",
-      "link": "/item/asahidake_ko"
+      "link": "/item/ski_pending_08_en"
     },
     {
       "id": "dive_pending_10_en",
@@ -8382,6 +8403,27 @@
       "link": "/item/dive_pending_10_ko"
     },
     {
+      "id": "ski_pending_08_ko",
+      "lang": "ko",
+      "title": "사호로 리조트 완전 정복: 클럽메드와 함께 즐기는 홋카이도 파우더 스키",
+      "lat": 43.168,
+      "lng": 142.778,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/ski_pending_08.jpg",
+      "youtube_id": "",
+      "address": "Sahoro Resort, Japan",
+      "published": "2026-09-20",
+      "summary": "클럽메드가 운영하는 홋카이도 사호로 리조트에서 가족 스키 여행부터 파우더 트리런까지 즐기는 법을 소개합니다. 공항 이동부터 예약 팁까지 실전 정보를 정리했습니다.",
+      "website": "",
+      "tel": "",
+      "region": "hokkaido",
+      "source_image": "",
+      "link": "/item/ski_pending_08_ko"
+    },
+    {
       "id": "camp_pending_07_en",
       "lang": "en",
       "title": "Biei Camp Base: Hokkaido's Patchwork-Hills Basecamp for Every Season",
@@ -8401,27 +8443,6 @@
       "region": "hokkaido",
       "source_image": "",
       "link": "/item/camp_pending_07_en"
-    },
-    {
-      "id": "sahoro_ko",
-      "lang": "ko",
-      "title": "사호로 리조트 완전 정복: 클럽메드와 함께 즐기는 홋카이도 파우더 스키",
-      "lat": 43.168,
-      "lng": 142.815,
-      "activity": "ski",
-      "categories": [
-        "Ski"
-      ],
-      "thumbnail": "/static/images/sahoro.jpg",
-      "youtube_id": "",
-      "address": "일본 홋카이도 신토쿠정",
-      "published": "2026-09-20",
-      "summary": "클럽메드가 운영하는 홋카이도 사호로 리조트에서 가족 스키 여행부터 파우더 트리런까지 즐기는 법을 소개합니다. 공항 이동부터 예약 팁까지 실전 정보를 정리했습니다.",
-      "website": "https://www.sahoro.co.jp/",
-      "tel": "",
-      "region": "hokkaido",
-      "source_image": "",
-      "link": "/item/sahoro_ko"
     },
     {
       "id": "surf_pending_10_en",
@@ -8485,6 +8506,27 @@
       "region": "kyushu",
       "source_image": "",
       "link": "/item/surf_pending_09_en"
+    },
+    {
+      "id": "ski_pending_07_en",
+      "lang": "en",
+      "title": "Asahidake Ropeway Ski: Hokkaido's Wildest Backcountry Powder Access",
+      "lat": 43.664,
+      "lng": 142.854,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/ski_pending_07.jpg",
+      "youtube_id": "",
+      "address": "Asahidake Ropeway Ski, Japan",
+      "published": "2026-09-20",
+      "summary": "Asahidake Ropeway opens the door to Hokkaido's most volcanic, least-groomed skiing, where a single gondola ride swaps a quiet trailhead for open alpine powder bowls.",
+      "website": "",
+      "tel": "",
+      "region": "hokkaido",
+      "source_image": "",
+      "link": "/item/ski_pending_07_en"
     },
     {
       "id": "camp_pending_08_ko",
@@ -8970,25 +9012,46 @@
       "link": "/item/camp_pending_04_en"
     },
     {
-      "id": "nozawa_onsen_ko",
+      "id": "surf_pending_01_en",
+      "lang": "en",
+      "title": "Chigasaki Southern Beach: Tokyo's Closest Real Surf Break",
+      "lat": 35.318,
+      "lng": 139.404,
+      "activity": "surf",
+      "categories": [
+        "Surf"
+      ],
+      "thumbnail": "/static/images/surf_pending_01.jpg",
+      "youtube_id": "",
+      "address": "Chigasaki Southern Beach, Japan",
+      "published": "2026-09-14",
+      "summary": "A river-mouth beach break an hour from Shibuya, framed by the offshore silhouette of Eboshi-iwa rock and the hometown legend of Southern All Stars.",
+      "website": "",
+      "tel": "",
+      "region": "kanto",
+      "source_image": "",
+      "link": "/item/surf_pending_01_en"
+    },
+    {
+      "id": "ski_pending_01_ko",
       "lang": "ko",
-      "title": "노자와온천 스키장: 온천 마을이 산을 품은 나가노 파우더",
-      "lat": 36.92,
-      "lng": 138.44,
+      "title": "하쿠바 코르티나: 햇포원 줄을 피해 자작나무 파우더를 타는 산",
+      "lat": 36.758,
+      "lng": 137.872,
       "activity": "ski",
       "categories": [
         "Ski"
       ],
-      "thumbnail": "/static/images/nozawa_onsen.jpg",
+      "thumbnail": "/static/images/ski_pending_01.jpg",
       "youtube_id": "",
-      "address": "일본 나가노현 노자와온센",
+      "address": "Hakuba Cortina, Japan",
       "published": "2026-09-14",
-      "summary": "노자와온천은 1300년 온천 마을과 나가노에서 손꼽히는 낙차를 한 동선에 묶습니다. 가파른 트리 라인 뒤에 나무 땔감 공동탕이 기다리는, 산과 마을이 한 목적지인 리조트입니다.",
-      "website": "https://nozawaski.com/",
+      "summary": "하쿠바 코르티나는 햇포원의 리프트 줄 대신 자작나무 글레이드와 밸리에서 가장 마른 눈을 고르는 산입니다. 하쿠바를 한 번 다녀온 파우더 사냥꾼에게 로컬이 보내는 두 번째 리조트입니다.",
+      "website": "",
       "tel": "",
       "region": "nagano",
       "source_image": "",
-      "link": "/item/nozawa_onsen_ko"
+      "link": "/item/ski_pending_01_ko"
     },
     {
       "id": "dive_pending_02_ko",
@@ -9010,6 +9073,48 @@
       "region": "okinawa",
       "source_image": "",
       "link": "/item/dive_pending_02_ko"
+    },
+    {
+      "id": "ski_pending_03_ko",
+      "lang": "ko",
+      "title": "묘코 스기노하라: 8.5km 정설 코스를 마라톤처럼 타는 산",
+      "lat": 36.875,
+      "lng": 138.191,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/ski_pending_03.jpg",
+      "youtube_id": "",
+      "address": "Myoko Suginohara, Japan",
+      "published": "2026-09-14",
+      "summary": "8.5km 정설 하강과 혼슈에서도 마른 호수 효과 파우더를 가진 묘코 스기노하라는, 인파보다 주행 거리를 원하는 스키어에게 보답합니다.",
+      "website": "",
+      "tel": "",
+      "region": "niigata",
+      "source_image": "",
+      "link": "/item/ski_pending_03_ko"
+    },
+    {
+      "id": "camp_pending_01_ko",
+      "lang": "ko",
+      "title": "모토스코 캠프: 천 엔 지폐의 후지가 밤에 가장 선명한 호숫가",
+      "lat": 35.468,
+      "lng": 138.592,
+      "activity": "camp",
+      "categories": [
+        "Camp"
+      ],
+      "thumbnail": "/static/images/camp_pending_01.jpg",
+      "youtube_id": "",
+      "address": "Lake Motosu Camp, Japan",
+      "published": "2026-09-14",
+      "summary": "천 엔 지폐에 실린 모토스코 호숫가에서 캠프하세요. 후지가 전선 없이 수면 위로 서고, 후지오호 중 가장 깊은 호수가 밤을 더 차갑고 하늘을 더 맑게 유지합니다.",
+      "website": "",
+      "tel": "",
+      "region": "chubu",
+      "source_image": "",
+      "link": "/item/camp_pending_01_ko"
     },
     {
       "id": "camp_pending_03_ko",
@@ -9075,67 +9180,25 @@
       "link": "/item/dive_pending_01_ko"
     },
     {
-      "id": "hakuba_cortina_ko",
+      "id": "ski_pending_02_ko",
       "lang": "ko",
-      "title": "하쿠바 코르티나: 햇포원 줄을 피해 자작나무 파우더를 타는 산",
-      "lat": 36.768,
-      "lng": 137.874,
+      "title": "노자와온천 스키장: 온천 마을이 산을 품은 나가노 파우더",
+      "lat": 36.922,
+      "lng": 138.446,
       "activity": "ski",
       "categories": [
         "Ski"
       ],
-      "thumbnail": "/static/images/hakuba_cortina.jpg",
+      "thumbnail": "/static/images/ski_pending_02.jpg",
       "youtube_id": "",
-      "address": "일본 나가노현 오타리촌",
+      "address": "Nozawa Onsen Ski Resort, Japan",
       "published": "2026-09-14",
-      "summary": "하쿠바 코르티나는 햇포원의 리프트 줄 대신 자작나무 글레이드와 밸리에서 가장 마른 눈을 고르는 산입니다. 하쿠바를 한 번 다녀온 파우더 사냥꾼에게 로컬이 보내는 두 번째 리조트입니다.",
-      "website": "https://www.hakuba-cortina.jp/",
+      "summary": "노자와온천은 1300년 온천 마을과 나가노에서 손꼽히는 낙차를 한 동선에 묶습니다. 가파른 트리 라인 뒤에 나무 땔감 공동탕이 기다리는, 산과 마을이 한 목적지인 리조트입니다.",
+      "website": "",
       "tel": "",
       "region": "nagano",
       "source_image": "",
-      "link": "/item/hakuba_cortina_ko"
-    },
-    {
-      "id": "shonan_chigasaki_ko",
-      "lang": "ko",
-      "title": "치가사키 서던비치: 도쿄에서 가장 가까운 진짜 서프 브레이크",
-      "lat": 35.314,
-      "lng": 139.405,
-      "activity": "surf",
-      "categories": [
-        "Surf"
-      ],
-      "thumbnail": "/static/images/shonan_chigasaki.jpg",
-      "youtube_id": "",
-      "address": "일본 가나가와현 지가사키시",
-      "published": "2026-09-14",
-      "summary": "시부야에서 한 시간, 사강 하구 비치브레이크. 바다 위 에보시이와 서던올스타즈의 고향 전설이 한 해변에 겹칩니다.",
-      "website": "",
-      "tel": "",
-      "region": "kanto",
-      "source_image": "",
-      "link": "/item/shonan_chigasaki_ko"
-    },
-    {
-      "id": "fuji_motosu_camp_en",
-      "lang": "en",
-      "title": "Lake Motosu Camp: Japan's Sharpest View of Mount Fuji After Dark",
-      "lat": 35.462,
-      "lng": 138.687,
-      "activity": "camp",
-      "categories": [
-        "Camp"
-      ],
-      "thumbnail": "/static/images/fuji_motosu_camp.jpg",
-      "youtube_id": "",
-      "address": "Lake Motosu, Fujikawaguchiko, Yamanashi, Japan",
-      "published": "2026-09-14",
-      "summary": "Camp on the banknote-famous shore of Lake Motosu, where Fuji rises unobstructed over still water and the deepest of the Fuji Five Lakes keeps nights colder and skies clearer than its neighbors.",
-      "website": "",
-      "tel": "",
-      "region": "chubu",
-      "source_image": "",
-      "link": "/item/fuji_motosu_camp_en"
+      "link": "/item/ski_pending_02_ko"
     },
     {
       "id": "dive_pending_03_ko",
@@ -9201,6 +9264,27 @@
       "link": "/item/camp_pending_03_en"
     },
     {
+      "id": "camp_pending_01_en",
+      "lang": "en",
+      "title": "Lake Motosu Camp: Japan's Sharpest View of Mount Fuji After Dark",
+      "lat": 35.468,
+      "lng": 138.592,
+      "activity": "camp",
+      "categories": [
+        "Camp"
+      ],
+      "thumbnail": "/static/images/camp_pending_01.jpg",
+      "youtube_id": "",
+      "address": "Lake Motosu Camp, Japan",
+      "published": "2026-09-14",
+      "summary": "Camp on the banknote-famous shore of Lake Motosu, where Fuji rises unobstructed over still water and the deepest of the Fuji Five Lakes keeps nights colder and skies clearer than its neighbors.",
+      "website": "",
+      "tel": "",
+      "region": "chubu",
+      "source_image": "",
+      "link": "/item/camp_pending_01_en"
+    },
+    {
       "id": "dive_pending_03_en",
       "lang": "en",
       "title": "Kumejima Dive: Hammerhead Season, Hidden Caves, and Okinawa's Sharpest Visibility",
@@ -9222,67 +9306,25 @@
       "link": "/item/dive_pending_03_en"
     },
     {
-      "id": "myoko_suginohara_ko",
-      "lang": "ko",
-      "title": "묘코 스기노하라: 8.5km 정설 코스를 마라톤처럼 타는 산",
-      "lat": 36.876,
-      "lng": 138.142,
+      "id": "ski_pending_02_en",
+      "lang": "en",
+      "title": "Nozawa Onsen Ski Resort: Nagano's Hot-Spring Powder Playground",
+      "lat": 36.922,
+      "lng": 138.446,
       "activity": "ski",
       "categories": [
         "Ski"
       ],
-      "thumbnail": "/static/images/myoko_suginohara.jpg",
+      "thumbnail": "/static/images/ski_pending_02.jpg",
       "youtube_id": "",
-      "address": "일본 니가타현 묘코 시 스기노하라",
+      "address": "Nozawa Onsen Ski Resort, Japan",
       "published": "2026-09-14",
-      "summary": "8.5km 정설 하강과 혼슈에서도 마른 호수 효과 파우더를 가진 묘코 스기노하라는, 인파보다 주행 거리를 원하는 스키어에게 보답합니다.",
-      "website": "https://www.suginohara.com/",
-      "tel": "",
-      "region": "niigata",
-      "source_image": "",
-      "link": "/item/myoko_suginohara_ko"
-    },
-    {
-      "id": "fuji_motosu_camp_ko",
-      "lang": "ko",
-      "title": "모토스코 캠프: 천 엔 지폐의 후지가 밤에 가장 선명한 호숫가",
-      "lat": 35.462,
-      "lng": 138.687,
-      "activity": "camp",
-      "categories": [
-        "Camp"
-      ],
-      "thumbnail": "/static/images/fuji_motosu_camp.jpg",
-      "youtube_id": "",
-      "address": "일본 야마나시현 후지카와구치코 모토스코",
-      "published": "2026-09-14",
-      "summary": "천 엔 지폐에 실린 모토스코 호숫가에서 캠프하세요. 후지가 전선 없이 수면 위로 서고, 후지오호 중 가장 깊은 호수가 밤을 더 차갑고 하늘을 더 맑게 유지합니다.",
+      "summary": "Nozawa Onsen pairs a 1,300-year-old hot-spring village with one of Nagano's biggest vertical drops, letting skiers soak in wood-fired public baths after a day on steep, tree-lined pistes. Its blend of Austrian ski heritage, fire-festival folklore, and genuinely challenging terrain makes it a rare resort where the mountain and the town feel like a single destination.",
       "website": "",
       "tel": "",
-      "region": "chubu",
+      "region": "nagano",
       "source_image": "",
-      "link": "/item/fuji_motosu_camp_ko"
-    },
-    {
-      "id": "shonan_chigasaki_en",
-      "lang": "en",
-      "title": "Chigasaki Southern Beach: Tokyo's Closest Real Surf Break",
-      "lat": 35.314,
-      "lng": 139.405,
-      "activity": "surf",
-      "categories": [
-        "Surf"
-      ],
-      "thumbnail": "/static/images/shonan_chigasaki.jpg",
-      "youtube_id": "",
-      "address": "Chigasaki, Kanagawa, Japan",
-      "published": "2026-09-14",
-      "summary": "A river-mouth beach break an hour from Shibuya, framed by the offshore silhouette of Eboshi-iwa rock and the hometown legend of Southern All Stars.",
-      "website": "",
-      "tel": "",
-      "region": "kanto",
-      "source_image": "",
-      "link": "/item/shonan_chigasaki_en"
+      "link": "/item/ski_pending_02_en"
     },
     {
       "id": "dive_pending_01_en",
@@ -9306,6 +9348,48 @@
       "link": "/item/dive_pending_01_en"
     },
     {
+      "id": "surf_pending_01_ko",
+      "lang": "ko",
+      "title": "치가사키 서던비치: 도쿄에서 가장 가까운 진짜 서프 브레이크",
+      "lat": 35.318,
+      "lng": 139.404,
+      "activity": "surf",
+      "categories": [
+        "Surf"
+      ],
+      "thumbnail": "/static/images/surf_pending_01.jpg",
+      "youtube_id": "",
+      "address": "Chigasaki Southern Beach, Japan",
+      "published": "2026-09-14",
+      "summary": "시부야에서 한 시간, 사강 하구 비치브레이크. 바다 위 에보시이와 서던올스타즈의 고향 전설이 한 해변에 겹칩니다.",
+      "website": "",
+      "tel": "",
+      "region": "kanto",
+      "source_image": "",
+      "link": "/item/surf_pending_01_ko"
+    },
+    {
+      "id": "ski_pending_03_en",
+      "lang": "en",
+      "title": "Myoko Suginohara: Japan's Longest Groomed Run for Ski Marathoners",
+      "lat": 36.875,
+      "lng": 138.191,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/ski_pending_03.jpg",
+      "youtube_id": "",
+      "address": "Myoko Suginohara, Japan",
+      "published": "2026-09-14",
+      "summary": "Home to an 8.5km groomed descent and some of Japan's driest lake-effect powder, Myoko Suginohara rewards skiers who want mileage over crowds.",
+      "website": "",
+      "tel": "",
+      "region": "niigata",
+      "source_image": "",
+      "link": "/item/ski_pending_03_en"
+    },
+    {
       "id": "dive_pending_02_en",
       "lang": "en",
       "title": "Aka Island Dive: Exploring Okinawa's Kerama Blue Underwater World",
@@ -9325,6 +9409,27 @@
       "region": "okinawa",
       "source_image": "",
       "link": "/item/dive_pending_02_en"
+    },
+    {
+      "id": "ski_pending_01_en",
+      "lang": "en",
+      "title": "Hakuba Cortina: Nagano's Powder Sanctuary for Tree-Ski Purists",
+      "lat": 36.758,
+      "lng": 137.872,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/ski_pending_01.jpg",
+      "youtube_id": "",
+      "address": "Hakuba Cortina, Japan",
+      "published": "2026-09-14",
+      "summary": "Hakuba Cortina trades Happo-one's lift lines for silent birch glades and some of the driest snow in the valley. It's the resort locals send visiting powder hounds to when they've already 'done' Hakuba once.",
+      "website": "",
+      "tel": "",
+      "region": "nagano",
+      "source_image": "",
+      "link": "/item/ski_pending_01_en"
     },
     {
       "id": "tomamu_en",
@@ -9451,6 +9556,27 @@
       "region": "chubu",
       "source_image": "",
       "link": "/item/shizuoka_ohsezaki_en"
+    },
+    {
+      "id": "nozawa_onsen_ko",
+      "lang": "ko",
+      "title": "노자와 온센 스키장",
+      "lat": 36.92,
+      "lng": 138.44,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/nozawa_onsen.jpg",
+      "youtube_id": "",
+      "address": "일본 나가노현 노자와온센",
+      "published": "2026-08-15",
+      "summary": "노자와 온센 — 온천 마을·료칸 숙박, 나가노 파우더 가이드.",
+      "website": "https://nozawaski.com/",
+      "tel": "",
+      "region": "nagano",
+      "source_image": "",
+      "link": "/item/nozawa_onsen_ko"
     },
     {
       "id": "okinawa_yonaguni_en",
@@ -10608,6 +10734,27 @@
       "link": "/item/niseko_village_en"
     },
     {
+      "id": "hakuba_cortina_ko",
+      "lang": "ko",
+      "title": "하쿠바 코르티나",
+      "lat": 36.768,
+      "lng": 137.874,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/hakuba_cortina.jpg",
+      "youtube_id": "",
+      "address": "일본 나가노현 오타리촌",
+      "published": "2026-08-15",
+      "summary": "하쿠바 코르티나 — 파우더 트리·북하쿠바 한산 지대 가이드.",
+      "website": "https://www.hakuba-cortina.jp/",
+      "tel": "",
+      "region": "nagano",
+      "source_image": "",
+      "link": "/item/hakuba_cortina_ko"
+    },
+    {
       "id": "shizuoka_iso_en",
       "lang": "en",
       "title": "Shizuoka Iso / Suruga Coast",
@@ -10627,6 +10774,27 @@
       "region": "chubu",
       "source_image": "",
       "link": "/item/shizuoka_iso_en"
+    },
+    {
+      "id": "shonan_chigasaki_ko",
+      "lang": "ko",
+      "title": "지가사키 서던 비치",
+      "lat": 35.314,
+      "lng": 139.405,
+      "activity": "surf",
+      "categories": [
+        "Surf"
+      ],
+      "thumbnail": "/static/images/shonan_chigasaki.jpg",
+      "youtube_id": "",
+      "address": "일본 가나가와현 지가사키시",
+      "published": "2026-08-15",
+      "summary": "쇼난 서프 문화의 중심 지가사키. 레슨과 JR 접근이 편함.",
+      "website": "",
+      "tel": "",
+      "region": "kanto",
+      "source_image": "",
+      "link": "/item/shonan_chigasaki_ko"
     },
     {
       "id": "chiba_hebara_en",
@@ -10734,6 +10902,27 @@
       "link": "/item/chiba_kujukuri_en"
     },
     {
+      "id": "fuji_motosu_camp_en",
+      "lang": "en",
+      "title": "Lake Motosu Camp Area",
+      "lat": 35.462,
+      "lng": 138.687,
+      "activity": "camp",
+      "categories": [
+        "Camp"
+      ],
+      "thumbnail": "/static/images/fuji_motosu_camp.jpg",
+      "youtube_id": "",
+      "address": "Lake Motosu, Fujikawaguchiko, Yamanashi, Japan",
+      "published": "2026-08-15",
+      "summary": "Fuji lakeside camping classic — car-camp sites and iconic Motosu reflections.",
+      "website": "",
+      "tel": "",
+      "region": "chubu",
+      "source_image": "",
+      "link": "/item/fuji_motosu_camp_en"
+    },
+    {
       "id": "hokkaido_toya_camp_en",
       "lang": "en",
       "title": "Lake Toya Camp Area",
@@ -10753,6 +10942,27 @@
       "region": "hokkaido",
       "source_image": "",
       "link": "/item/hokkaido_toya_camp_en"
+    },
+    {
+      "id": "asahidake_ko",
+      "lang": "ko",
+      "title": "아사히다케 스키장",
+      "lat": 43.659,
+      "lng": 142.81,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/asahidake.jpg",
+      "youtube_id": "",
+      "address": "일본 홋카이도 히가시카와정 아사히다케",
+      "published": "2026-08-15",
+      "summary": "아사히다케 — 다이세쓰잔 백컨트리형 지형·온천 마을 가이드.",
+      "website": "https://asahidake.hokkaido.jp/",
+      "tel": "",
+      "region": "hokkaido",
+      "source_image": "",
+      "link": "/item/asahidake_ko"
     },
     {
       "id": "kiroro_ko",
@@ -11616,6 +11826,27 @@
       "link": "/item/niseko_annupuri_ko"
     },
     {
+      "id": "myoko_suginohara_ko",
+      "lang": "ko",
+      "title": "묘코 스기노하라",
+      "lat": 36.876,
+      "lng": 138.142,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/myoko_suginohara.jpg",
+      "youtube_id": "",
+      "address": "일본 니가타현 묘코 시 스기노하라",
+      "published": "2026-08-15",
+      "summary": "묘코 스기노하라 — 장거리 코스, 니가타 파우더·패밀리 가이드.",
+      "website": "https://www.suginohara.com/",
+      "tel": "",
+      "region": "niigata",
+      "source_image": "",
+      "link": "/item/myoko_suginohara_ko"
+    },
+    {
       "id": "shiga_kogen_ko",
       "lang": "ko",
       "title": "시가 고원",
@@ -11698,6 +11929,27 @@
       "region": "hokkaido",
       "source_image": "",
       "link": "/item/hokkaido_toya_camp_ko"
+    },
+    {
+      "id": "fuji_motosu_camp_ko",
+      "lang": "ko",
+      "title": "모토스코 캠프 에리어",
+      "lat": 35.462,
+      "lng": 138.687,
+      "activity": "camp",
+      "categories": [
+        "Camp"
+      ],
+      "thumbnail": "/static/images/fuji_motosu_camp.jpg",
+      "youtube_id": "",
+      "address": "일본 야마나시현 후지카와구치코 모토스코",
+      "published": "2026-08-15",
+      "summary": "후지산 호수 캠핑 클래식. 모토스코 역광 뷰와 차박 사이트.",
+      "website": "",
+      "tel": "",
+      "region": "chubu",
+      "source_image": "",
+      "link": "/item/fuji_motosu_camp_ko"
     },
     {
       "id": "chiba_kujukuri_ko",
@@ -11805,6 +12057,27 @@
       "link": "/item/chiba_hebara_ko"
     },
     {
+      "id": "shonan_chigasaki_en",
+      "lang": "en",
+      "title": "Chigasaki Southern Beach",
+      "lat": 35.314,
+      "lng": 139.405,
+      "activity": "surf",
+      "categories": [
+        "Surf"
+      ],
+      "thumbnail": "/static/images/shonan_chigasaki.jpg",
+      "youtube_id": "",
+      "address": "Chigasaki, Kanagawa, Japan",
+      "published": "2026-08-15",
+      "summary": "Shonan’s cultural surf town — Southern Beach vibe, lessons, and JR access from Tokyo.",
+      "website": "",
+      "tel": "",
+      "region": "kanto",
+      "source_image": "",
+      "link": "/item/shonan_chigasaki_en"
+    },
+    {
       "id": "shizuoka_iso_ko",
       "lang": "ko",
       "title": "시즈오카 이소·스루가 코스트",
@@ -11866,6 +12139,27 @@
       "region": "hokkaido",
       "source_image": "",
       "link": "/item/niseko_village_ko"
+    },
+    {
+      "id": "sahoro_ko",
+      "lang": "ko",
+      "title": "사호로 리조트",
+      "lat": 43.168,
+      "lng": 142.815,
+      "activity": "ski",
+      "categories": [
+        "Ski"
+      ],
+      "thumbnail": "/static/images/sahoro.jpg",
+      "youtube_id": "",
+      "address": "일본 홋카이도 신토쿠정",
+      "published": "2026-08-15",
+      "summary": "사호로 — 도카치 파우더·한산한 슬로프·온천 호텔 가이드.",
+      "website": "https://www.sahoro.co.jp/",
+      "tel": "",
+      "region": "hokkaido",
+      "source_image": "",
+      "link": "/item/sahoro_ko"
     },
     {
       "id": "izu_ito_ko",

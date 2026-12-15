@@ -58,10 +58,6 @@ _SLUG_OVERRIDES: dict[str, tuple[str, str, str]] = {
     "ski_pending_01": ("hakuba", "白馬 ホテル", "Hakuba"),
     "ski_pending_02": ("nozawa", "野沢温泉 宿", "Nozawa Onsen"),
     "ski_pending_03": ("myoko", "妙高 ホテル", "Myoko"),
-    # Slugs that absorbed the pending pages above (2026-12-15 merge).
-    "hakuba_cortina": ("hakuba", "白馬 ホテル", "Hakuba"),
-    "nozawa_onsen": ("nozawa", "野沢温泉 宿", "Nozawa Onsen"),
-    "myoko_suginohara": ("myoko", "妙高 ホテル", "Myoko"),
 }
 
 _PLACE_RULES: tuple[tuple[str, str, str, str], ...] = (
