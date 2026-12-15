@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy — OK Template</title>
-    <meta name="description" content="How OK Template uses cookies, Google Analytics, Google AdSense, and contact form data.">
+    <title>{{ '개인정보 처리방침' if (request.args.get('lang') or active_lang) == 'ko' else 'Privacy Policy' }} — {{ site.site_name }}</title>
+    <meta name="description" content="How {{ site.site_name }} uses cookies, Google Analytics, Google Ads measurement, affiliate links, and contact form data.">
     <meta name="robots" content="index,follow">
-    <link rel="canonical" href="https://example.com/privacy.html">
-    <link rel="alternate" hreflang="en" href="https://example.com/privacy.html">
-    <link rel="alternate" hreflang="ko" href="https://example.com/privacy.html?lang=ko">
+    <link rel="canonical" href="{{ site.site_url }}/privacy.html{{ '?lang=ko' if (request.args.get('lang') or active_lang) == 'ko' else '' }}">
+    <link rel="alternate" hreflang="en" href="{{ site.site_url }}/privacy.html">
+    <link rel="alternate" hreflang="ko" href="{{ site.site_url }}/privacy.html?lang=ko">
+    <link rel="alternate" hreflang="x-default" href="{{ site.site_url }}/privacy.html">
     <style>
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
                line-height: 1.7; background: #F3F7F6; color: #555; margin: 0; padding: 40px 20px; }
@@ -37,20 +38,20 @@
   Shared Privacy Policy body (Korean).
   Variables: site_name, domain, contact_url, updated_at
 #}
-<p><strong>최종 업데이트:</strong> 2026년 7월 12일</p>
+<p><strong>최종 업데이트:</strong> 2026년 12월 15일</p>
 
 <p>
-  본 개인정보 처리방침은 <strong>example.com</strong>에서 운영하는
-  <strong>OK Template</strong>(이하 “사이트”)가 웹사이트 이용 시
+  본 개인정보 처리방침은 <strong>jpfun.net</strong>에서 운영하는
+  <strong>{{ site.site_name }}</strong>(이하 “사이트”)가 웹사이트 이용 시
   정보를 어떻게 수집·이용·공유하는지 설명합니다. 사이트를 이용하시면
   본 방침에 동의한 것으로 간주됩니다. 동의하지 않으시면 이용을 중단해 주세요.
 </p>
 
 <h2>1. 운영자 안내</h2>
 <p>
-  OK Template는 가이드, 지도, 디렉터리 등 무료 정보·편집 콘텐츠를 제공합니다.
-  사이트에 소개된 학교·식당·숙소·골프장 등의 공식 사이트가 아니며,
-  별도 명시가 없는 한 해당 업체와 제휴 관계가 없습니다.
+  {{ site.site_name }}는 일본 스키·서핑·다이빙·캠핑 정보를 지도와 가이드로 제공하는 무료 정보 사이트입니다.
+  소개된 스키장·서핑 포인트·다이빙 숍·캠핑장·숙소의 공식 사이트가 아니며,
+  아래 7-1항의 제휴 프로그램을 제외하면 해당 업체와 제휴 관계가 없습니다.
 </p>
 
 <h2>2. 수집하는 정보</h2>
@@ -95,10 +96,11 @@
   <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Analytics 선택 해제</a>.
 </p>
 
-<h2>5. Google AdSense 및 광고</h2>
+<h2>5. Google 광고(Google Ads) 및 광고 측정</h2>
 <p>
-  본 사이트는 <strong>Google AdSense</strong>를 사용하며 Google 및 파트너 광고가 표시될 수 있습니다.
-  Google 등 제3자 광고 사업자는 쿠키를 이용해 이전 방문 기록에 기반한 광고를 게재할 수 있습니다.
+  본 사이트는 <strong>Google Ads</strong>로 사이트를 홍보하며, 광고 성과 측정과 리마케팅을 위해
+  Google의 태그와 쿠키를 사용할 수 있습니다. Google 등 제3자 광고 사업자는 쿠키를 이용해
+  본 사이트 및 다른 사이트 방문 기록에 기반한 광고를 다른 웹사이트에 게재할 수 있습니다.
 </p>
 <ul>
   <li>
@@ -128,9 +130,16 @@
   <li>합병·양도 등 사업 이전 시(관련 통지가 필요한 경우 안내)</li>
 </ul>
 
+<h2>7-1. 제휴(어필리에이트) 링크</h2>
+<p>
+  일부 숙소·장비 링크는 제휴 링크입니다(라쿠텐 트래블, 아고다, Amazon 등). 링크를 통해 예약·구매가 이루어지면
+  이용자의 추가 부담 없이 사이트가 소정의 수수료를 받을 수 있습니다. 제휴 여부는 추천 내용에 영향을 주지 않습니다.
+  Amazon의 어소시에이트로서 {{ site.site_name }}는 적격 판매를 통해 수입을 얻습니다.
+</p>
+
 <h2>8. 외부 링크</h2>
 <p>
-  지도, 예약, 학교·업체 사이트 등 외부 링크가 포함될 수 있습니다.
+  지도, 예약, 업체 사이트 등 외부 링크가 포함될 수 있습니다.
   해당 사이트의 개인정보 처리에 대해서는 책임지지 않습니다.
 </p>
 
@@ -173,7 +182,7 @@
 <h2>15. 문의</h2>
 <p>
   개인정보 관련 문의:
-  <a href="/contact.html">OK Template 문의하기</a>
+  <a href="/contact.html?lang=ko">{{ site.site_name }} 문의하기</a>
 </p>
     {% else %}
     <h1>Privacy Policy</h1>
@@ -181,22 +190,22 @@
   Shared Privacy Policy body (English).
   Variables: site_name, domain, contact_url, updated_at
 #}
-<p><strong>Last updated:</strong> July 12, 2026</p>
+<p><strong>Last updated:</strong> December 15, 2026</p>
 
 <p>
-  This Privacy Policy describes how <strong>OK Template</strong>
+  This Privacy Policy describes how <strong>{{ site.site_name }}</strong>
   (“we,” “us,” or “the Site”), operated at
-  <strong>example.com</strong>, collects, uses, and shares information
+  <strong>jpfun.net</strong>, collects, uses, and shares information
   when you visit or use this website. By using the Site, you agree to this Policy.
   If you do not agree, please do not use the Site.
 </p>
 
 <h2>1. Who we are</h2>
 <p>
-  OK Template provides free editorial and informational content
-  (guides, maps, directories, and related pages). We are not a school, restaurant,
-  hotel, golf course, or other venue listed on the Site, and we are not
-  affiliated with those third parties unless explicitly stated.
+  {{ site.site_name }} provides free maps and guides for skiing, surfing, scuba diving
+  and camping in Japan. We are not the official site of any ski resort, surf spot,
+  dive shop, campground or hotel listed on the Site, and apart from the affiliate
+  programs in section 7.1 we are not affiliated with them.
 </p>
 
 <h2>2. Information we collect</h2>
@@ -251,11 +260,11 @@
   <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out</a>.
 </p>
 
-<h2>5. Google AdSense and advertising</h2>
+<h2>5. Google Ads and ad measurement</h2>
 <p>
-  This Site uses <strong>Google AdSense</strong> and may display ads from Google
-  and participating partners. Third-party vendors, including Google, use cookies
-  to serve ads based on your prior visits to this Site and/or other sites on the Internet.
+  We promote the Site with <strong>Google Ads</strong> and may use Google tags and cookies
+  to measure ad performance and for remarketing. Third-party vendors, including Google,
+  use cookies to show our ads on other websites based on your prior visits to this Site.
 </p>
 <ul>
   <li>
@@ -297,9 +306,17 @@
   <li><strong>Business transfers</strong> if we undergo a merger, acquisition, or asset sale (you will be notified where required)</li>
 </ul>
 
+<h2>7.1 Affiliate links</h2>
+<p>
+  Some lodging and gear links are affiliate links (Rakuten Travel, Agoda, Amazon and others).
+  If you book or buy through them, we may earn a small commission at no extra cost to you.
+  Commissions do not change what we recommend. As an Amazon Associate, {{ site.site_name }}
+  earns from qualifying purchases.
+</p>
+
 <h2>8. External links</h2>
 <p>
-  The Site links to third-party websites (maps, booking partners, schools,
+  The Site links to third-party websites (maps, booking partners,
   venues, social networks, etc.). We are not responsible for their content or
   privacy practices. Review their policies before providing personal data.
 </p>
@@ -351,7 +368,7 @@
   Questions about this Privacy Policy or your information:
 </p>
 <p>
-  <a href="/contact.html">Contact OK Template</a>
+  <a href="/contact.html">Contact {{ site.site_name }}</a>
 </p>
     {% endif %}
     <div class="btn-row"><a class="btn" href="/">Back to Home</a></div>

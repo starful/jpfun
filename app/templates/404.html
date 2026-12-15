@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="{{ 'ko' if lang == 'ko' else 'en' }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <title>{{ '페이지를 찾을 수 없습니다' if lang == 'ko' else 'Page not found' }} - {{ site.site_name }}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <style>
+        .nf { max-width: 560px; margin: 60px auto; padding: 40px 28px; background: #fff; border-radius: 12px;
+              box-shadow: 0 8px 30px rgba(0,0,0,0.08); text-align: center; line-height: 1.7; }
+        .nf h1 { font-size: 1.6rem; margin: 0 0 10px; }
+        .nf ul { list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+        .nf a { display: inline-block; padding: 8px 16px; border-radius: 20px; background: #0F2A32; color: #fff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <header style="padding: 20px; text-align: center; border-bottom: 1px solid #eaeaea;">
+        <a href="/{{ '?lang=ko' if lang == 'ko' else '' }}"><img src="/static/images/logo.png" alt="{{ site.site_name }}" style="height: 60px;"></a>
+    </header>
+    <main class="nf">
+        {% set q = '?lang=ko' if lang == 'ko' else '' %}
+        {% if lang == 'ko' %}
+        <h1>페이지를 찾을 수 없습니다</h1>
+        <p>주소가 바뀌었거나 삭제된 페이지입니다. 아래에서 다시 찾아보세요.</p>
+        {% else %}
+        <h1>Page not found</h1>
+        <p>This page has moved or no longer exists. Try one of these instead.</p>
+        {% endif %}
+        <ul>
+            <li><a href="/ski{{ q }}">⛷️ Ski</a></li>
+            <li><a href="/surf{{ q }}">🏄 Surf</a></li>
+            <li><a href="/dive{{ q }}">🤿 Scuba</a></li>
+            <li><a href="/camp{{ q }}">🏕️ Camp</a></li>
+            <li><a href="/guide{{ q }}">📖 Guides</a></li>
+        </ul>
+    </main>
+</body>
+</html>

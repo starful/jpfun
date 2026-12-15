@@ -3,7 +3,7 @@ lang: en
 activity: ski
 title: 'Japan Ski Pass Guide: Day Tickets vs Multi-Resort vs Season Passes (Decision
   Chart)'
-summary: 'Day tickets, multi-resort bundles or season passes? Match the pass to your trip length in Hokkaido and Nagano and see where each one breaks even.'
+summary: 'Japan has no single national ski pass — day tickets, multi-resort bundles, and season passes work differently by region, so this guide explains what each actually covers and how to pick between them.'
 date: '2026-08-19'
 description: 'Japan ski pass comparison: day tickets, multi-resort bundles, or season
   passes for Hokkaido (Niseko, Furano) and Nagano. Quick decision chart for cost savings

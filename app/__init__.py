@@ -20,6 +20,11 @@ try:
 except ImportError:
     from reactions import reactions_bp
 
+try:
+    from .redirects import ITEM_REDIRECTS
+except ImportError:
+    from redirects import ITEM_REDIRECTS
+
 app.register_blueprint(reactions_bp)
 
 SITE_URL = SITE_CONFIG['site_url'].rstrip('/')
@@ -1219,8 +1224,14 @@ def guide_list():
     )
 
 
-@app.route('/resorts')
 @app.route('/clinics')
+def clinics_legacy_redirect():
+    """Leftover path from an earlier template; permanently point it at /resorts."""
+    qs = request.query_string.decode('utf-8')
+    return redirect('/resorts' + (f'?{qs}' if qs else ''), code=301)
+
+
+@app.route('/resorts')
 def resort_list():
     """Directory of all leisure spots (optional activity query)."""
     lang = request.args.get('lang', 'en')
@@ -1310,8 +1321,9 @@ def resort_list():
 def guide_detail(guide_id):
     path = os.path.join(GUIDE_DIR, f"{guide_id}.md")
     if not os.path.exists(path):
-        lang_q = request.args.get('lang', 'en')
-        return redirect(f"/guide?lang={lang_q}" if lang_q != 'en' else '/guide')
+        # Real 404 (not a redirect to /guide) so search engines drop dead URLs
+        # instead of treating them as soft-404 duplicates of the guide index.
+        abort(404)
 
     with open(path, 'r', encoding='utf-8') as f:
         raw = _clean_md(f.read())
@@ -1368,6 +1380,12 @@ def guide_detail(guide_id):
 def item_detail(item_id):
     md_path = os.path.join(CONTENT_DIR, f"{item_id}.md")
     if not os.path.exists(md_path):
+        base_id, lang_sfx = _split_lang_id(item_id)
+        target = ITEM_REDIRECTS.get(base_id)
+        if target:
+            new_id = f"{target}_{lang_sfx}" if lang_sfx else target
+            qs = request.query_string.decode('utf-8')
+            return redirect(f"/item/{new_id}" + (f"?{qs}" if qs else ''), code=301)
         abort(404)
 
     with open(md_path, 'r', encoding='utf-8') as f:
@@ -1701,6 +1719,12 @@ def sitemap_xml():
         + '</urlset>'
     )
     return Response(xml, mimetype='application/xml')
+
+@app.errorhandler(404)
+def not_found(_e):
+    lang = request.args.get('lang', 'en')
+    return render_template('404.html', site=SITE_CONFIG, lang=lang), 404
+
 
 @app.route('/about.html')
 def about():

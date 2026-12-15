@@ -13,3 +13,5 @@ app/static/images/*.png
 !app/static/images/favicon.ico
 !app/static/images/default.jpg
 !app/content/**
+
+content_archive/

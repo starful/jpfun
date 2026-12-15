@@ -39,19 +39,10 @@ Lake Toya Camp Area,도야코 캠프 에리어,hokkaido_toya_camp,camp,42.58,140
 Hakone / Ashinoko Camp Area,하코네·아시노코 캠프,kanto_hakone_camp,camp,35.233,139.037,"Hakone, Kanagawa, Japan","Tokyo weekend, Lake, Onsen",,kanto
 Norikura Highland Camp,노리쿠라 고원 캠프,chubu_norikura_camp,camp,36.12,137.58,"Norikura Highland, Gifu / Nagano border, Japan","Alpine road, Cool, Scenic",,chubu
 Setouchi Island Camp Stops,세토우치 섬 캠프 스톱,chugoku_setouchi_camp,camp,34.3,133.2,"Seto Inland Sea islands, Hiroshima area, Japan","Island, Mild climate, Art islands nearby",,chugoku
-Hakuba Cortina,하쿠바 코르티나,ski_pending_01,ski,36.758,137.872,"Hakuba Cortina, Japan",pending queue,,nagano
-Nozawa Onsen Ski Resort,노자와온천 스키장,ski_pending_02,ski,36.922,138.446,"Nozawa Onsen Ski Resort, Japan",pending queue,,nagano
-Myoko Suginohara,묘코 스기노하라,ski_pending_03,ski,36.875,138.191,"Myoko Suginohara, Japan",pending queue,,niigata
-Naeba Ski Resort,나에바 스키장,ski_pending_04,ski,36.792,138.782,"Naeba Ski Resort, Japan",pending queue,,niigata
-Kandatsu Kogen,칸다츠 고원,ski_pending_05,ski,36.898,138.812,"Kandatsu Kogen, Japan",pending queue,,niigata
 Ishiuchi Maruyama,이시우치 마루야마,ski_pending_06,ski,36.968,138.828,"Ishiuchi Maruyama, Japan",pending queue,,niigata
-Asahidake Ropeway Ski,아사히다케 로프웨이,ski_pending_07,ski,43.664,142.854,"Asahidake Ropeway Ski, Japan",pending queue,,hokkaido
-Sahoro Resort,사호로 리조트,ski_pending_08,ski,43.168,142.778,"Sahoro Resort, Japan",pending queue,,hokkaido
 Kamui Ski Links,카무이 스키링스,ski_pending_09,ski,43.686,142.358,"Kamui Ski Links, Japan",pending queue,,hokkaido
 Tashiro Kagura Mitsumata,타시로·카구라,ski_pending_10,ski,36.912,139.032,"Tashiro Kagura Mitsumata, Japan",pending queue,,niigata
-Chigasaki Southern Beach,치가사키 서던비치,surf_pending_01,surf,35.318,139.404,"Chigasaki Southern Beach, Japan",pending queue,,kanto
 Katase Nishihama,카타세 니시하마,surf_pending_02,surf,35.304,139.482,"Katase Nishihama, Japan",pending queue,,kanto
-Torami Beach,토라미 비치,surf_pending_03,surf,35.332,140.386,"Torami Beach, Japan",pending queue,,kanto
 Ichinomiya Taito,이치노미야 타이토,surf_pending_04,surf,35.372,140.386,"Ichinomiya Taito, Japan",pending queue,,kanto
 Shikama Beach,시카마 비치,surf_pending_05,surf,34.712,137.292,"Shikama Beach, Japan",pending queue,,chubu
 Irinosaki,이리노사키,surf_pending_06,surf,34.628,138.892,"Irinosaki, Japan",pending queue,,chubu
@@ -69,11 +60,8 @@ Atami Dive Point,아타미 다이브,dive_pending_07,dive,35.094,139.072,"Atami 
 Amami Kakeroma Dive,아마미 카케로마,dive_pending_08,dive,28.122,129.242,"Amami Kakeroma Dive, Japan",pending queue,,kyushu
 Yakushima Dive,야쿠시마 다이브,dive_pending_09,dive,30.342,130.512,"Yakushima Dive, Japan",pending queue,,kyushu
 Sado Island Dive,사도지마 다이브,dive_pending_10,dive,38.022,138.372,"Sado Island Dive, Japan",pending queue,,chubu
-Lake Motosu Camp,모토스코 캠프,camp_pending_01,camp,35.468,138.592,"Lake Motosu Camp, Japan",pending queue,,chubu
-Lake Shoji Camp,쇼지코 캠프,camp_pending_02,camp,35.492,138.612,"Lake Shoji Camp, Japan",pending queue,,chubu
 Nasu Highlands Camp,나스 고원 캠프,camp_pending_03,camp,37.122,139.972,"Nasu Highlands Camp, Japan",pending queue,,kanto
 Manza Campground,만자 캠핑장,camp_pending_04,camp,36.642,138.522,"Manza Campground, Japan",pending queue,,kanto
-Tateshina Lake Camp,타테시나 호수 캠프,camp_pending_05,camp,36.102,138.302,"Tateshina Lake Camp, Japan",pending queue,,chubu
 Lake Towada Camp,도와다코 캠프,camp_pending_06,camp,40.432,140.882,"Lake Towada Camp, Japan",pending queue,,tohoku
 Biei Camp Base,비에이 캠프,camp_pending_07,camp,43.592,142.472,"Biei Camp Base, Japan",pending queue,,hokkaido
 Shiretoko Camp,시레토코 캠프,camp_pending_08,camp,44.072,145.112,"Shiretoko Camp, Japan",pending queue,,hokkaido
