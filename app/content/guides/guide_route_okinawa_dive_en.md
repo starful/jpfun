@@ -4,8 +4,7 @@ activity: route
 emoji: 🤿
 title: 'Okinawa Scuba Diving Weekend Guide: Kerama vs Ishigaki + 2-Day Itinerary'
 date: '2026-08-12'
-summary: Enhanced title with difficulty-level and wildlife keywords. Added certification-level
-  section and seasonal booking timing to support decision-making.
+summary: 'Kerama for calm, beginner-friendly reefs or Ishigaki for mantas — a 2-day Okinawa dive weekend with boat booking and certification tips.'
 description: 'Weekend scuba diving in Okinawa: compare Kerama (calm, accessible) vs
   Ishigaki (mantas). Includes boat booking strategy, 2-day itinerary, and dive tips.'
 seo_title: 'Okinawa Scuba Diving Weekend: Kerama (Beginner) vs Ishigaki (Mantas) +

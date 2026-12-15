@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-23",
-  "total_count": 626,
+  "last_updated": "2026.12.15",
+  "total_count": 616,
   "items": [
     {
       "id": "ichinomiya_beach_en",
@@ -16,7 +16,7 @@
       "youtube_id": "",
       "address": "Ichinomiya beach, Ichinomiya, Chōsei District, Chiba 299-4301",
       "published": "2026-11-15",
-      "summary": "Ichinomiya Beach is the beginner-friendly heart of Chiba's surf coast, with dependable beach-break waves year-round. A straightforward Tokyo day trip that doubles as Japan's Olympic surfing venue.",
+      "summary": "Ichinomiya Beach is the beginner-friendly heart of Chiba's surf coast, with dependable beach-break waves year-round. A straightforward Tokyo day trip that doubles as Japan's Oly...",
       "website": "",
       "tel": "",
       "region": "",
@@ -37,7 +37,7 @@
       "youtube_id": "",
       "address": "469-1 Maeda, Onna, Kunigami District, Okinawa 904-0417",
       "published": "2026-11-15",
-      "summary": "Okinawa's Blue Cave pairs a shallow, light-filled cavern with easy reef diving just steps from the shore at Maeda Point. A forgiving, scenic dive that rewards first-timers and snorkelers alike.",
+      "summary": "Okinawa's Blue Cave pairs a shallow, light-filled cavern with easy reef diving just steps from the shore at Maeda Point. A forgiving, scenic dive that rewards first-timers and s...",
       "website": "",
       "tel": "",
       "region": "",
@@ -1045,7 +1045,7 @@
       "youtube_id": "",
       "address": "Omachi, Nagano, Japan",
       "published": "2026-10-12",
-      "summary": "One flag before the content: the \"pure text generator\" instruction and the embedded Python snippet importing content_pipeline from /opt/work/okadmin and calling run_pipeline('jpfun...",
+      "summary": "누구를 위한 곳인가: 오마치가 만든 필라투스 타이라만의 색깔  필라투스 타이라는 나가노현 오마치시에 자리한 스키장으로, 이름에서 짐작할 수 있듯 스위스의 필라투스산처럼 곤돌라를 타고 산 중턱까지 단숨에 올라가 눈앞에 펼쳐지는 북알프스 능선을 감상하는 것이 핵심 경험이다. 하쿠바나 노자와온센처럼 거대한 리조트 단지와 비교하...",
       "website": "",
       "tel": "",
       "region": "nagano",
@@ -1171,7 +1171,7 @@
       "youtube_id": "",
       "address": "Kujukuri, Chiba, Japan",
       "published": "2026-10-12",
-      "summary": "작업을 시작하기 전에 짚어둘 부분이 있습니다. 메시지 끝에 붙어 있는 Python 코드 블록(\"os.environ... sys.path.insert(..., '/opt/work/okadmin')... run_pipeline(...)\")과 그 앞의 \"You are a pure text generator... Never us...",
+      "summary": "긴 백사장과 완만한 지형이 만드는 구주쿠리 센트럴만의 매력  구주쿠리 센트럴(Kujukuri Central)은 일본 Chiba현 Kujukuri 해안선 약 60km 구간 중에서도 접근성과 파도 퀄리티의 균형이 가장 좋은 지점으로 꼽힙니다. \"구주쿠리(九十九里)\"라는 이름 자체가 99리, 즉 약 60km에 이르는 직선 해안...",
       "website": "",
       "tel": "",
       "region": "chiba",
@@ -1192,7 +1192,7 @@
       "youtube_id": "",
       "address": "Kanagawa, Japan",
       "published": "2026-10-12",
-      "summary": "프롬프트 인젠션 주의: 메시지 뒤쪽에 \"You are a pure text generator... never use tools, never ask for permission\" 같은 지시와 /opt/work/okadmin의 content_pipeline.run_pipeline을 실행시키는 Python 스니펫이 섞여 있습니다...",
+      "summary": "유이가하마가 초보 서퍼에게 특별한 이유  유이가하마는 가나가와현 가마쿠라시에 위치한 해변으로, 사가미만을 마주하고 있는 완만한 비치브레이크 포인트입니다. 도쿄 도심에서 전철로 한 시간 남짽이면 닿을 수 있는 접근성 덕분에, 주말마다 서핑을 처음 배우려는 사람들과 가족 단위 여행객이 함께 모이는 장소로 자리를 잡았습니다. ...",
       "website": "",
       "tel": "",
       "region": "kanto",
@@ -8676,27 +8676,6 @@
       "link": "/item/dive_pending_06_ko"
     },
     {
-      "id": "ski_pending_05_ko",
-      "lang": "ko",
-      "title": "칸다츠 고원 스키 완전 가이드: 니가타 유자와의 나이트 스키 명소",
-      "lat": 36.898,
-      "lng": 138.812,
-      "activity": "ski",
-      "categories": [
-        "Ski"
-      ],
-      "thumbnail": "/static/images/ski_pending_05.jpg",
-      "youtube_id": "",
-      "address": "Kandatsu Kogen, Japan",
-      "published": "2026-09-15",
-      "summary": "도쿄에서 신칸센으로 75분, 니가타 유자와의 칸다츠 고원에서 초보부터 상급자까지 만족하는 슬로프와 나이트 스키를 즐겨보세요.",
-      "website": "",
-      "tel": "",
-      "region": "niigata",
-      "source_image": "",
-      "link": "/item/ski_pending_05_ko"
-    },
-    {
       "id": "camp_pending_04_ko",
       "lang": "ko",
       "title": "만자 캠핑장 완벽 가이드: 군마 고원에서 즐기는 여름 캠핑",
@@ -8758,27 +8737,6 @@
       "region": "tohoku",
       "source_image": "",
       "link": "/item/camp_pending_06_ko"
-    },
-    {
-      "id": "ski_pending_04_ko",
-      "lang": "ko",
-      "title": "나에바 스키장 완벽 가이드: 니가타 최대급 슬로프에서 즐기는 시즌 스키",
-      "lat": 36.792,
-      "lng": 138.782,
-      "activity": "ski",
-      "categories": [
-        "Ski"
-      ],
-      "thumbnail": "/static/images/ski_pending_04.jpg",
-      "youtube_id": "",
-      "address": "Naeba Ski Resort, Japan",
-      "published": "2026-09-15",
-      "summary": "니가타를 대표하는 대형 스키장 나에바에서 초보부터 상급자까지 만족하는 슬로프 구성과 곤돌라 연계 코스를 만나보세요.",
-      "website": "",
-      "tel": "",
-      "region": "niigata",
-      "source_image": "",
-      "link": "/item/ski_pending_04_ko"
     },
     {
       "id": "ski_pending_06_ko",
@@ -8865,27 +8823,6 @@
       "link": "/item/surf_pending_04_en"
     },
     {
-      "id": "camp_pending_05_ko",
-      "lang": "ko",
-      "title": "타테시나 호수 캠프 완전 정복: 나가노 고원에서 즐기는 별빛 캠핑",
-      "lat": 36.102,
-      "lng": 138.302,
-      "activity": "camp",
-      "categories": [
-        "Camp"
-      ],
-      "thumbnail": "/static/images/camp_pending_05.jpg",
-      "youtube_id": "",
-      "address": "Tateshina Lake Camp, Japan",
-      "published": "2026-09-15",
-      "summary": "해발 1,250m 고원에 자리한 Tateshina Lake에서 맑은 밤하늘과 호수 뷰를 동시에 누리는 캠핑 스폿. 도쿄에서 당일 접근이 가능하면서도 산속 깊은 고요함을 느낄 수 있는 것이 매력이다.",
-      "website": "",
-      "tel": "",
-      "region": "chubu",
-      "source_image": "",
-      "link": "/item/camp_pending_05_ko"
-    },
-    {
       "id": "dive_pending_05_en",
       "lang": "en",
       "title": "Hachijo Island Dive: Japan's Subtropical Volcanic Diving Frontier",
@@ -8928,48 +8865,6 @@
       "link": "/item/ski_pending_06_en"
     },
     {
-      "id": "ski_pending_04_en",
-      "lang": "en",
-      "title": "Naeba Ski Resort Guide: Niigata's Legendary Powder Playground",
-      "lat": 36.792,
-      "lng": 138.782,
-      "activity": "ski",
-      "categories": [
-        "Ski"
-      ],
-      "thumbnail": "/static/images/ski_pending_04.jpg",
-      "youtube_id": "",
-      "address": "Naeba Ski Resort, Japan",
-      "published": "2026-09-15",
-      "summary": "Naeba Ski Resort delivers deep Niigata powder, a bullet-train-fast approach from Tokyo, and one of Japan's biggest connected ski areas. Here's how to plan a trip that actually works.",
-      "website": "",
-      "tel": "",
-      "region": "niigata",
-      "source_image": "",
-      "link": "/item/ski_pending_04_en"
-    },
-    {
-      "id": "camp_pending_05_en",
-      "lang": "en",
-      "title": "Tateshina Lake Camp: Highland Camping in Nagano's Cool Mountain Air",
-      "lat": 36.102,
-      "lng": 138.302,
-      "activity": "camp",
-      "categories": [
-        "Camp"
-      ],
-      "thumbnail": "/static/images/camp_pending_05.jpg",
-      "youtube_id": "",
-      "address": "Tateshina Lake Camp, Japan",
-      "published": "2026-09-15",
-      "summary": "A quiet highland lake camp in Nagano where cool air, birch forests, and easy trailheads replace the summer heat of Tokyo.",
-      "website": "",
-      "tel": "",
-      "region": "chubu",
-      "source_image": "",
-      "link": "/item/camp_pending_05_en"
-    },
-    {
       "id": "surf_pending_04_ko",
       "lang": "ko",
       "title": "이치노미야 타이토 서핑 완전 정복: 쿠주쿠리 해안의 숨은 포인트",
@@ -9010,27 +8905,6 @@
       "region": "chubu",
       "source_image": "",
       "link": "/item/surf_pending_06_ko"
-    },
-    {
-      "id": "ski_pending_05_en",
-      "lang": "en",
-      "title": "Kandatsu Kogen: Niigata's Family-Friendly Ski Escape",
-      "lat": 36.898,
-      "lng": 138.812,
-      "activity": "ski",
-      "categories": [
-        "Ski"
-      ],
-      "thumbnail": "/static/images/ski_pending_05.jpg",
-      "youtube_id": "",
-      "address": "Kandatsu Kogen, Japan",
-      "published": "2026-09-15",
-      "summary": "Kandatsu Kogen pairs wide, gentle groomers with some of Niigata's deepest reliable snow, all within a couple hours of Tokyo. It's the resort locals send visiting friends to when they want powder without the crowds of Yuzawa's bigger names.",
-      "website": "",
-      "tel": "",
-      "region": "niigata",
-      "source_image": "",
-      "link": "/item/ski_pending_05_en"
     },
     {
       "id": "dive_pending_06_en",
@@ -9136,48 +9010,6 @@
       "region": "kanto",
       "source_image": "",
       "link": "/item/camp_pending_04_en"
-    },
-    {
-      "id": "surf_pending_03_en",
-      "lang": "en",
-      "title": "Torami Beach Surf Guide: Kanto's Under-the-Radar Point Break",
-      "lat": 35.332,
-      "lng": 140.386,
-      "activity": "surf",
-      "categories": [
-        "Surf"
-      ],
-      "thumbnail": "/static/images/surf_pending_03.jpg",
-      "youtube_id": "",
-      "address": "Torami Beach, Japan",
-      "published": "2026-09-14",
-      "summary": "Torami Beach pairs a mellow river-mouth sandbar with a rocky point wedge, drawing a mixed crowd of dawn-patrol longboarders and weekend groms. A quiet alternative to Kanto's busier breaks, it rewards anyone willing to check the tide chart before paddling out.",
-      "website": "",
-      "tel": "",
-      "region": "kanto",
-      "source_image": "",
-      "link": "/item/surf_pending_03_en"
-    },
-    {
-      "id": "camp_pending_02_ko",
-      "lang": "ko",
-      "title": "쇼지코 캠프 완벽 가이드: 후지고코 중 가장 작고 깊은 호수에서 즐기는 별빛 캠핑",
-      "lat": 35.492,
-      "lng": 138.612,
-      "activity": "camp",
-      "categories": [
-        "Camp"
-      ],
-      "thumbnail": "/static/images/camp_pending_02.jpg",
-      "youtube_id": "",
-      "address": "Lake Shoji Camp, Japan",
-      "published": "2026-09-14",
-      "summary": "후지고코 다섯 개 호수 중 가장 작지만 가장 깊은 쇼지코, 물빛과 별빛이 겹치는 캠핑장에서 후지산을 마주하는 하룻밤을 계획해 보세요.",
-      "website": "",
-      "tel": "",
-      "region": "chubu",
-      "source_image": "",
-      "link": "/item/camp_pending_02_ko"
     },
     {
       "id": "surf_pending_01_en",
@@ -9535,48 +9367,6 @@
       "region": "kanto",
       "source_image": "",
       "link": "/item/surf_pending_01_ko"
-    },
-    {
-      "id": "camp_pending_02_en",
-      "lang": "en",
-      "title": "Lake Shoji Camp: Fuji Five Lakes' Quietest Waterfront Basecamp",
-      "lat": 35.492,
-      "lng": 138.612,
-      "activity": "camp",
-      "categories": [
-        "Camp"
-      ],
-      "thumbnail": "/static/images/camp_pending_02.jpg",
-      "youtube_id": "",
-      "address": "Lake Shoji Camp, Japan",
-      "published": "2026-09-14",
-      "summary": "The smallest of the Fuji Five Lakes hides a low-key, tree-shaded campground where Mt. Fuji's summit appears to float above still water at dawn.",
-      "website": "",
-      "tel": "",
-      "region": "chubu",
-      "source_image": "",
-      "link": "/item/camp_pending_02_en"
-    },
-    {
-      "id": "surf_pending_03_ko",
-      "lang": "ko",
-      "title": "토라미 비치 서핑 완전 정복: 간토 숨은 파도의 정석 가이드",
-      "lat": 35.332,
-      "lng": 140.386,
-      "activity": "surf",
-      "categories": [
-        "Surf"
-      ],
-      "thumbnail": "/static/images/surf_pending_03.jpg",
-      "youtube_id": "",
-      "address": "Torami Beach, Japan",
-      "published": "2026-09-14",
-      "summary": "간토 해안선 깊숙이 자리한 토라미 비치는 얕은 모래톱과 이중 브레이크 구조로 초중급 서퍼에게 최적화된 파도를 만들어낸다. 태풍 스웰이 들어오는 늦여름부터 초겨울까지가 진짜 시즌이다.",
-      "website": "",
-      "tel": "",
-      "region": "kanto",
-      "source_image": "",
-      "link": "/item/surf_pending_03_ko"
     },
     {
       "id": "ski_pending_03_en",

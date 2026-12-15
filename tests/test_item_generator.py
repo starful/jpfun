@@ -172,9 +172,9 @@ def test_saved_pending_ko_items_pass_theme_gate():
     guards = _load("content_guards")
     root = Path(__file__).resolve().parents[1] / "app" / "content"
     for name in (
-        "surf_pending_03_ko.md",
+        "surf_pending_05_ko.md",
         "dive_pending_03_ko.md",
-        "camp_pending_02_ko.md",
+        "camp_pending_04_ko.md",
     ):
         path = root / name
         if not path.is_file():

@@ -2,13 +2,13 @@
 lang: en
 activity: route
 emoji: 🏕️
-title: 'Lake Motosu Camping Route: One-Night Fuji Five Lakes Guide - JPFun'
+title: 'Lake Motosu Camping Route: One-Night Fuji Five Lakes Guide'
 date: '2026-08-12'
 summary: A compact one-night Lake Motosu car-camp route in the Fuji Five Lakes — book
   early, catch a calm dawn, and exit via onsen or a slow drive.
 description: 'Plan a one-night Lake Motosu camp near Mt Fuji: booking tips, a calm
   dawn view, and a soft exit via onsen or a ramen stop.'
-seo_title: 'Lake Motosu Camp Guide: One-Night Fuji Five Lakes Route - JPFun'
+seo_title: 'Lake Motosu Camp Guide: One-Night Fuji Five Lakes Route'
 seo_description: 'Plan a one-night Lake Motosu camp near Mt Fuji: booking tips, a
   calm dawn view, and a soft exit via onsen or a ramen stop.'
 ---

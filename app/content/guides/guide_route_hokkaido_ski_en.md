@@ -5,9 +5,7 @@ emoji: ⛷️
 title: 'First-Time Hokkaido Ski Trip: Niseko vs Furano 3–4 Day Route + Gear Rental
   Budget'
 date: '2026-08-12'
-summary: Emphasized 'first-time' and budget keywords in title for discovery. Added
-  gear rental costs and budget breakdown section to support beginner planning and
-  cost estimation.
+summary: 'First Hokkaido ski trip: choose Niseko or Furano, ski two days, keep a flex day, and budget for rental gear and onsen stops.'
 description: 'First-time Hokkaido skiing: pick Niseko or Furano, ski 2 days, reserve
   rental gear in advance. Beginner-friendly 3–4 day itinerary with onsen breaks and
   budget tips.'
